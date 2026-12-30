@@ -1,0 +1,6 @@
+{
+  "name": "Airbus A380-841 · 3D Model",
+  "description": "Precision 1:1 scale interactive Three.js 3D model of the Lufthansa Airbus A380-841 (D-AIMD Tokio) featured in Mighty Planes S1 E3.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
